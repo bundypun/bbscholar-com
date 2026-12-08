@@ -1,0 +1,1 @@
+This website includes locally hosted Noto Sans HK, Noto Serif HK, DM Sans and Cormorant Garamond font files. Each font remains licensed under the SIL Open Font License 1.1. Copyright notices and full license terms are provided in the corresponding files in this directory.
